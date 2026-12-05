@@ -4,6 +4,6 @@
 # 실행방법
 
 ```bash
-bash python main.py
+python main.py
 ```
 
